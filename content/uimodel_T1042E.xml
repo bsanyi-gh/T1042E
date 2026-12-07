@@ -1,0 +1,395 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<WebUIModel csempeMod="MENU" id="T1042E" info="Bejelentő és változásbejelentő lap az egyszerűsített foglalkoztatásra irányuló jogviszony adatairól" mainDocumentId="T1042E" major="1" minor="0" mukodesiMod="CSEMPES" name="T1042E" templateType="single" tipus="VALTOZAS_BEJELENTO" webDefaultLength="4" webInfo="Bejelentő és változásbejelentő az egyszerűsített foglalkoztatásra irányuló jogviszony adatairól" webName="EFO bejelentése" webOnell="false">
+    <Form id="T1042E" name="T1042E" webDefaultLength="4" webInfo="Bejelentő és változásbejelentő az egyszerűsített foglalkoztatásra irányuló jogviszony adatairól" webName="EFO bejelentése">
+        <Assistants>
+            <AssistantItem id="ROOT_ASSISTANTITEM" leaf="false" name="Mezők hozzáadása" pos="0"/>
+            <TileAssistants/>
+        </Assistants>
+        <Attachements>
+            <ATCSIZES size="0MB" sum_size="0MB" rsize="2147483647" rsum_size="2147483647"/>
+            <ATTACHEMENT id="1" description="T1042E" required="0" min_count="0" max_count="0" file_extensions="DOC;PDF;ODT;ZIP;RAR;BMP;JPG;TIF"/>
+        </Attachements>
+        <DynGroup chainId="120013">
+            <SimpleView defaultView="LIST">
+                <SimpleViewItem grid="12" hdText="900000">
+                    <fid>0BXXXXC0001AA</fid>
+                </SimpleViewItem>
+                <SimpleViewItem grid="4" hdText="900001">
+                    <fid>0BXXXXC0002AA</fid>
+                </SimpleViewItem>
+                <SimpleViewItem grid="4" hdText="900002">
+                    <fid>0BXXXXC0003BA</fid>
+                </SimpleViewItem>
+                <SimpleViewItem grid="1" hdText="900003">
+                    <fid>0BXXXXC0004AA</fid>
+                </SimpleViewItem>
+                <SimpleViewItem grid="4" hdText="900004">
+                    <fid>0BXXXXD0005AA</fid>
+                </SimpleViewItem>
+                <SimpleViewItem grid="4" hdText="900005">
+                    <fid>0BXXXXD0009AA</fid>
+                </SimpleViewItem>
+                <SimpleViewItem grid="4" hdText="900006">
+                    <fid>0BXXXXD0008AA</fid>
+                </SimpleViewItem>
+                <SimpleViewItem grid="4" hdText="900007">
+                    <fid>0BXXXXD0010AA</fid>
+                </SimpleViewItem>
+            </SimpleView>
+        </DynGroup>
+        <DynamicStructure id="120014" maxCount="999">
+            <PartIndex fgId="120014" index="0"/>
+        </DynamicStructure>
+        <FieldGroup defaultGroup="true" index="0" maxCount="0" toggleSwitch="false" type="SIMPLE" fgroupType="NORMAL" id="120003" name="Foglalkoztató adatai" wId="FG1">
+            <Fid>0A0001C001A</Fid>
+            <Fid>0A0001C005A</Fid>
+            <Layout type="GROUP" wId="FG1_G1">
+                <Layout type="INLINE" wId="FG1_G1_I1">
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG1_G1_I1_IG1">
+                        <Field id="0A0001C001A" label="A foglalkoztató adószáma:" labelGrid="6" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="FŐ_fogl_adószám" webLength="4" wId="FG1_G1_I1_IG1_F1" calculated="false" default="false" irids="3" mask="########-#-##" maxLength="13" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG1_G1_I1_IG2">
+                        <Field id="0A0001C005A" label="A foglalkoztató adóazonosító jele:" labelGrid="6" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="FŐ_fogl_adóazon" webLength="4" wId="FG1_G1_I1_IG2_F1" calculated="false" default="false" irids="3" mask="##########" maxLength="10" metaType="1"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup chainId="120013" chainView="HORIZONTAL" defaultGroup="false" index="1" maxCount="999" nextId="120014" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120014" name="A foglalkoztatott azonosító adatai" wId="FG2">
+            <FGFunction btnLabel="Új jogviszony" name="fgNew"/>
+            <FGFunction btnLabel="Azonosító adatok betöltése" name="fgAdjust"/>
+            <FGFunction btnLabel="Jogviszony törlése" name="fgDelete"/>
+            <Fid>0BXXXXC0001AA</Fid>
+            <Fid>0BXXXXC0002AA</Fid>
+            <Fid>0BXXXXC0003BA</Fid>
+            <Fid>0BXXXXC0004AA</Fid>
+            <Fid>0BXXXXD0005AA</Fid>
+            <Fid>0BXXXXD0006AA</Fid>
+            <Fid>0BXXXXD0007AA</Fid>
+            <Fid>0BXXXXD0008AA</Fid>
+            <Fid>0BXXXXD0009AA</Fid>
+            <Fid>0BXXXXD0010AA</Fid>
+            <EnabledView>HORIZONTAL</EnabledView>
+            <Layout help="S_168.html" label="A FOGLALKOZTATOTT AZONOSÍTÓ ADATAI" type="TITLE" wId="FG2_T1">
+                <Layout type="GROUP" wId="FG2_T1_G1">
+                    <Layout type="INLINE" wId="FG2_T1_G1_I1">
+                        <Layout fixGrid="false" grid="12" type="INLINE_GROUP" wId="FG2_T1_G1_I1_IG1">
+                            <Field id="0BXXXXC0001AA" label="A foglalkoztatott neve:" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="P23_fogl_név" webLength="12" wId="FG2_T1_G1_I1_IG1_F1" calculated="false" default="false" irids="7" maxLength="50" metaType="1"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+                <Layout type="GROUP" wId="FG2_T1_G2">
+                    <Layout type="INLINE" wId="FG2_T1_G2_I1">
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG2_T1_G2_I1_IG1">
+                            <Field id="0BXXXXC0002AA" label="A foglalkoztatott adóazonosító jele:" labelPosition="TOP" mandatory="false" readonly="false" searcher="true" type="TEXT" vid="P23_fogl_adóazon" webLength="4" wId="FG2_T1_G2_I1_IG1_F1" calculated="false" default="false" irids="3" mask="##########" maxLength="10" metaType="1"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG2_T1_G2_I1_IG2">
+                            <Field id="0BXXXXC0003BA" label="A foglalkoztatott tajszáma:" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="P23_fogl_tajszám" webLength="4" wId="FG2_T1_G2_I1_IG2_F1" calculated="false" default="false" irids="3" mask="###.###.###" maxLength="11" metaType="1"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+                <Layout type="GROUP" wId="FG2_T1_G3">
+                    <Layout type="INLINE" wId="FG2_T1_G3_I1">
+                        <Layout fixGrid="false" grid="12" type="INLINE_GROUP_HORIZONTAL" wId="FG2_T1_G3_I1_IGH1">
+                            <Field id="0BXXXXC0004AA" label="A foglalkoztatott az Efo. tv. 2. § 6. pontja szerinti tagállamban vagy egyezményben részes másik államban biztosítással járó jogviszonnyal rendelkezik (ha igen, jelölje X-szel!):" labelGrid="12" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="CHECKBOX" vid="P23_más_állam_jv" webLength="1" wId="FG2_T1_G3_I1_IGH1_F1" calculated="false" default="false" irids="9" metaType="4"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout label="AZ EGYSZERŰSÍTETT FOGLALKOZTATÁS ADATAI" type="TITLE" wId="FG2_T2">
+                <Layout label="Az egyszerűsített foglalkoztatás (EFO) bejelentésére vonatkozó tájékoztatás: 1. Új egyszerűsített foglalkoztatásra irányuló jogviszonyt a foglalkoztatás napján is be lehet jelenteni, ami akkor minősül  jogszerűen bejelentettnek, ha azt a foglalkoztató a tényleges foglalkoztatás kezdetét megelőzően teszi meg. A bejelentést  követő 2 órán belül van lehetőség a bejelentés módosítására vagy visszavonására. 2. Ha a korábban benyújtott bejelentésben foglaltak szerint a foglalkoztatás a bejelentés napját követő napon kezdődött,  vagy ha a bejelentés egy napnál hosszabb időtartamú munkaviszonyra vonatkozott, akkor az EFO bejelentés módosításával  kapcsolatos adatokat a  foglalkoztatás napján 9:00 óráig kell a foglalkoztatónak bejelenteni abban az esetben, ha korábban  bejelentett foglalkoztatást (kezdetet/jelleget/munkanapok számát) módosít, töröl vagy visszavon. Ezt követően - jogszabályban  megfogalmazott esetek kivételével - adatjavítás csak a foglalkoztató azonosító adataiban végezhető.  3. A már eltelt/ledolgozott munkanapok nem törölhetők visszamenőlegesen. Törlés esetén a beérkezés időpontja alapján  a &quot;hátralévő&quot; napok törölhetők. Ebben az esetben a 9:00 órás időpontot figyelembe kell venni. " type="SUBTITLE" wId="FG2_T2_ST1">
+                    <Layout type="GROUP" wId="FG2_T2_ST1_G1">
+                        <Layout type="INLINE" wId="FG2_T2_ST1_G1_I1">
+                            <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG2_T2_ST1_G1_I1_IG1">
+<Field id="0BXXXXD0005AA" label="Az adatbejelentés jellege:" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="P23_jelleg" webLength="4" wId="FG2_T2_ST1_G1_I1_IG1_F1" calculated="false" default="false" dynList="false" irids="8" mask="#" maxLength="1" metaType="1" validation="true" valuesListIndex="1"/>
+                            </Layout>
+                        </Layout>
+                    </Layout>
+                </Layout>
+                <Layout type="GROUP" wId="FG2_T2_G2">
+                    <Layout type="INLINE" wId="FG2_T2_G2_I1">
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG2_T2_G2_I1_IG1">
+                            <Field id="0BXXXXD0006AA" label="A korábbi bejelentés nyilvántartási- vagy regisztrációs száma:" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="P23_korábbi_reg_szám" webLength="4" wId="FG2_T2_G2_I1_IG1_F1" calculated="false" default="false" help="D_3439.html" irids="3" mask="##########" maxLength="10" metaType="1"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG2_T2_G2_I1_IG2">
+                            <Field id="0BXXXXD0007AA" label="Igazolási kérelemmel benyújtott bejelentés:" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="CHECKBOX" vid="P23_ig_kérelem" webLength="4" wId="FG2_T2_G2_I1_IG2_F1" calculated="false" default="false" help="D_3651.html" irids="9" metaType="4"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG2_T2_G2_I1_IG3">
+                            <Field id="0BXXXXD0008AA" label="A foglalkoztatás jellege:" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="P23_fogl_jelleg" webLength="4" wId="FG2_T2_G2_I1_IG3_F1" calculated="false" default="false" dynList="false" irids="8" mask="##" maxLength="2" metaType="1" validation="true" valuesListIndex="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG2_T2_G2_I1_IG4">
+                            <Field id="0BXXXXD0009AA" label="A foglalkoztatás kezdete: (az Efo. tv. 11. § (7) bekezdésének b) pontja alapján)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="P23_fogl_kezdet" webLength="4" wId="FG2_T2_G2_I1_IG4_F1" calculated="false" default="false" help="D_3647.html" irids="3" mask="####.##.##" maxLength="8" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG2_T2_G2_I1_IG5">
+                            <Field id="0BXXXXD0010AA" label="A munkaviszony napjainak száma:" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="P23_napok_száma" webLength="4" wId="FG2_T2_G2_I1_IG5_F1" calculated="false" default="false" help="D_3648.html" irids="3" mask="###" maxLength="3" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <InputRule irid="1" irule="[A-Z]"/>
+        <InputRule irid="2" irule="[0-9,.]"/>
+        <InputRule irid="3" irule="[0-9]"/>
+        <InputRule irid="4" irule="[0-9+\-,.]"/>
+        <InputRule irid="5" irule="[A-Z0-9]"/>
+        <InputRule irid="6" irule="[A-ZÁÉÍÓÖŐÚÜŰ]"/>
+        <InputRule irid="7" irule="[^0-9]"/>
+        <InputRule irid="8" irule="[\x20-\uFFFF]"/>
+        <InputRule irid="9" irule="[ X]"/>
+        <InputRule irid="10" irule="[0-9+-]"/>
+        <Languages>
+            <LanguageCode>HU</LanguageCode>
+            <Language default="true" value="HU">
+                <Text id="900000" value="Neve"/>
+                <Text id="900001" value="Adóazonosító jele"/>
+                <Text id="900002" value="TAJ száma"/>
+                <Text id="900003" value="TAJ szám nélküli"/>
+                <Text id="900004" value="Bej. jelleg"/>
+                <Text id="900005" value="Fogl. Kezdete"/>
+                <Text id="900006" value="Fogl. Jellege"/>
+                <Text id="900007" value="Napok száma"/>
+            </Language>
+        </Languages>
+        <Menu>
+            <MenuItem id="ROOT_MENUITEM" leaf="false" name="Mezők hozzáadása" pos="0" wizard="false">
+                <MenuItem help="M_120002.html" id="120002" leaf="true" name="AZONOSÍTÓ ADATOK" parentId="ROOT_MENUITEM" pos="1" type="CSEMPE" wizard="false">
+                    <FieldGroupId>120003</FieldGroupId>
+                </MenuItem>
+                <MenuItem help="M_120006.html" id="120006" leaf="true" name="Egyszerűsített foglalkoztatás bejelentése, visszavonása, törlése" parentId="ROOT_MENUITEM" pos="2" type="CSEMPE" wizard="false">
+                    <FieldGroupId>120014</FieldGroupId>
+                </MenuItem>
+            </MenuItem>
+            <TileMenus>
+                <TileMenuItem id="120002"/>
+                <TileMenuItem id="120006"/>
+            </TileMenus>
+        </Menu>
+        <Message id="1" msgLevel="fatalerror">
+            <CalcId>783</CalcId>
+            <Msg>A bejelentés nem tartalmazza a foglalkoztató adatait. (Hibakód=&lt;M039&gt;)</Msg>
+        </Message>
+        <Message id="2" msgLevel="fatalerror">
+            <CalcId>799</CalcId>
+            <Msg>Az egyszerűsített foglalkoztatás bejelentése során legalább egy fő foglalkoztatott vonatkozásában bejelentést kell tennie, vagy visszavonást/törlést bejelentenie. (Hibakód=&lt;M038&gt;)</Msg>
+        </Message>
+        <Message id="3" msgLevel="warning">
+            <CalcId>813</CalcId>
+            <Msg>[Nyomtatvány] A munkavállaló egyszerűsített foglalkoztatásban bejelenthető munkanapjainak száma az ÁNYK-ban nem vizsgálható, javasoljuk a bejelentésre az ONYA-t vagy az EFO mobil alkalmazást.  A bejelenthető munkanapok száma a NAV-Mobilon is lekérdezhető.  (Hibakód=&lt;1064204/M084&gt;)</Msg>
+        </Message>
+        <Message id="4" msgLevel="error">
+            <CalcId>100001</CalcId>
+            <CalcId>100002</CalcId>
+            <CalcId>100003</CalcId>
+            <Msg>[Nyomtatvány] Verziokontroll=1</Msg>
+        </Message>
+        <Message id="5" msgLevel="fatalerror">
+            <CalcId>450</CalcId>
+            <Msg>A megadott foglalkoztató adószáma a NAV nyilvántartásában nem szerepel, vagy hibás. (Hibakód=&lt;M044&gt;)</Msg>
+        </Message>
+        <Message id="6" msgLevel="error">
+            <CalcId>789</CalcId>
+            <Msg>Ha rendelkezik adószámmal, akkor nem nyilatkozhat úgy, hogy előtársaságként teljesíti bejelentését. (Hibakód=&lt;1064148/M059&gt;)</Msg>
+        </Message>
+        <Message id="7" msgLevel="fatalerror">
+            <CalcId>745</CalcId>
+            <CalcId>784</CalcId>
+            <Msg>A főlap 1. rovat b) és c) pontja, vagy b) és d) pontja egyszerre nem lehet kitöltött, kérjük javítsa bejelentését. (Hibakód=&lt;1064131/M047&gt;)</Msg>
+        </Message>
+        <Message id="8" msgLevel="error">
+            <CalcId>786</CalcId>
+            <Msg>Ha előtársaságként korábban megtett bejelentését ismétli meg adószám megállapítását követően, akkor az adószám közlése kötelező. (Hibakód=&lt;1064147/M055&gt;)</Msg>
+        </Message>
+        <Message id="9" msgLevel="fatalerror">
+            <CalcId>747</CalcId>
+            <Msg>Adja meg a Főlap 1. d) pontban az előtársaságként benyújtott korábbi bejelentés számát!  (Hibakód=&lt;1064245/M043&gt;)</Msg>
+        </Message>
+        <Message id="10" msgLevel="error">
+            <CalcId>756</CalcId>
+            <Msg>Adja meg a korábbi bejelentés számának mind a 10 számjegyét. (Hibakód=&lt;1064216/M056&gt;)</Msg>
+        </Message>
+        <Message id="11" msgLevel="error">
+            <CalcId>762</CalcId>
+            <CalcId>787</CalcId>
+            <Msg>Az iktatószám nem megfelelő! (Hibakód=&lt;1064202/M057&gt;)</Msg>
+        </Message>
+        <Message id="12" msgLevel="error">
+            <CalcId>757</CalcId>
+            <Msg>Ha előtársaságként korábban megtett bejelentését ismétli meg adószám megállapítását követően, akkor a korábbi bejelentés iktatószámának megadása kötelező. (Hibakód=&lt;M071&gt;)</Msg>
+        </Message>
+        <Message id="13" msgLevel="fatalerror">
+            <CalcId>780</CalcId>
+            <Msg>Az adóazonosító jel megadása kötelező, ha a foglalkoztató egyéni vállalkozó, vagy előtársaságként még adószámmal nem rendelkezik. (Hibakód=&lt;M041&gt;)</Msg>
+        </Message>
+        <Message id="14" msgLevel="fatalerror">
+            <CalcId>806</CalcId>
+            <Msg>A foglalkoztató azonosításához szükséges adatok megadása kötelező. (Hibakód=&lt;M040&gt;)</Msg>
+        </Message>
+        <Message id="15" msgLevel="error">
+            <CalcId>451</CalcId>
+            <CalcId>125</CalcId>
+            <Msg>A foglalkoztató, vagy foglalkoztatott adóazonosító jele nem megfelelő, kérjük javítsa! (Hibakód=&lt;M019&gt;)</Msg>
+        </Message>
+        <Message id="16" msgLevel="error">
+            <CalcId>785</CalcId>
+            <Msg>Ha a foglalkoztató társas vállalkozás, akkor a foglalkoztató adóazonosító jele mezőt nem kell kitölteni. (Hibakód=&lt;1064187/M054&gt;)</Msg>
+        </Message>
+        <Message id="17" msgLevel="error">
+            <CalcId>788</CalcId>
+            <Msg>A foglalkoztató adóazonosító jelét kizárólag egyéni vállalkozó és magánszemély munkáltató esetén kell megadni. (Hibakód=&lt;1064203/M058&gt;)</Msg>
+        </Message>
+        <Message id="18" msgLevel="warning">
+            <CalcId>770</CalcId>
+            <CalcId>769</CalcId>
+            <Msg>Kérjük, szíveskedjen megadni az ügyintéző nevét és telefonszámát is a 4. sorban. (Hibakód=&lt;1064164/M050&gt;)</Msg>
+        </Message>
+        <Message id="19" msgLevel="error">
+            <CalcId>768</CalcId>
+            <CalcId>775</CalcId>
+            <CalcId>776</CalcId>
+            <Msg>A telefonszám rovatban kizárólag számokat, helyköz karaktert és az alábbi speciális karaktereket lehet megadni: - + /  (Hibakód=&lt;1064146/M053&gt;)</Msg>
+        </Message>
+        <Message id="20" msgLevel="fatalerror">
+            <CalcId>765</CalcId>
+            <CalcId>124</CalcId>
+            <Msg>A foglalkoztatott nevét és adóazonosító jelét kötelező megadni. (Hibakód=&lt;M015&gt;)</Msg>
+        </Message>
+        <Message id="21" msgLevel="fatalerror">
+            <CalcId>778</CalcId>
+            <Msg>A munkáltató és a munkavállaló nem lehet azonos. A jelenlegi kitöltés alapján a munkáltató adóazonosító jele és a munkavállaló adóazonosító jele megegyezik. (Hibakód=&lt;M064&gt;)</Msg>
+        </Message>
+        <Message id="22" msgLevel="fatalerror">
+            <CalcId>807</CalcId>
+            <Msg>A munkavállaló adóazonosító jelének megadása kötelező. Kérjük javítsa bejelentését! (Hibakód=&lt;M011&gt;)</Msg>
+        </Message>
+        <Message id="23" msgLevel="error">
+            <CalcId>26</CalcId>
+            <Msg>A foglalkoztatott tajszáma nem megfelelő, kérjük javítsa! (Hibakód=&lt;M001&gt;)</Msg>
+        </Message>
+        <Message id="24" msgLevel="error">
+            <CalcId>798</CalcId>
+            <Msg>Kérjük, adja meg  a foglalkoztatott tajszámát, vagy jelölje, ha a foglalkoztatott másik tagállamban biztosítással járó jogviszonnyal rendelkezik.  (Hibakód=&lt;M002&gt;)</Msg>
+        </Message>
+        <Message id="25" msgLevel="fatalerror">
+            <CalcId>364</CalcId>
+            <CalcId>793</CalcId>
+            <CalcId>748</CalcId>
+            <CalcId>749</CalcId>
+            <CalcId>794</CalcId>
+            <CalcId>751</CalcId>
+            <Msg>Az egyszerűsített foglalkoztatás adatait (adatbejelentés jellege, foglalkoztatás jellege, foglalkoztatás kezdete, munkaviszony napjainak száma) teljes körűen szíveskedjen megadni. (Hibakód=&lt;M003&gt;)</Msg>
+        </Message>
+        <Message id="26" msgLevel="warning">
+            <CalcId>790</CalcId>
+            <CalcId>771</CalcId>
+            <CalcId>774</CalcId>
+            <Msg>Tájékoztatjuk, hogy ez a törlő adatlap a megadott foglalkoztatás kezdethez és jelleghez kapcsolódó jogviszony vonatkozásában az adatlap beérkezésének időpontjában figyelembevehető, még le nem dolgozott napok számával fogja csökkenti a munkanapok számát, és nem az itt megadott napok számával. (Törlésre vonatkozó bejelentés esetén nem kell megadni a munkanapok számát). (Hibakód=&lt;M063&gt;)</Msg>
+        </Message>
+        <Message id="27" msgLevel="error">
+            <CalcId>737</CalcId>
+            <Msg>. (Hibakód=&lt;1064169/M051&gt;)</Msg>
+        </Message>
+        <Message id="28" msgLevel="error">
+            <CalcId>700</CalcId>
+            <Msg>Adja meg a korábbi bejelentés számának mind a 10 számjegyét. (Hibakód=&lt;1064201/M052&gt;)</Msg>
+        </Message>
+        <Message id="29" msgLevel="warning">
+            <CalcId>800</CalcId>
+            <Msg>Ha a NAV értesítését követően javítja bejelentését, akkor kötelezően meg kell adni a korábbi bejelentése számát. Ha igazolási kérelemmel kívánja bejelentését utólag teljesíteni, akkor erről kell nyilatkoznia. (Hibakód=&lt;1064145/M048&gt;)</Msg>
+        </Message>
+        <Message id="30" msgLevel="warning">
+            <CalcId>803</CalcId>
+            <Msg>Kérjük ne felejtse el csatolni az igazolási kérelmet bejelentéséhez, különben a feldolgozás nem lehetséges. (Hibakód=&lt;1064231/M068&gt;)</Msg>
+        </Message>
+        <Message id="31" msgLevel="warning">
+            <CalcId>808</CalcId>
+            <Msg>Kérjük csatoljon igazolási kérelmet a jelölt nyilatkozata alapján a kérelme elbírálhatósága érdekében! (Hibakód=&lt;M077&gt;)</Msg>
+        </Message>
+        <Message id="32" msgLevel="error">
+            <CalcId>795</CalcId>
+            <CalcId>796</CalcId>
+            <Msg>Az egyszerűsített foglalkoztatás adatait (adatbejelentés jellege, foglalkoztatás jellege, foglalkoztatás kezdete) teljes körűen szíveskedjen megadni a jogviszony azonosíthatóság érdekében. (Hibakód=&lt;M004&gt;)</Msg>
+        </Message>
+        <Message id="33" msgLevel="fatalerror">
+            <CalcId>750</CalcId>
+            <Msg>A foglalkoztatás kezdete 2010. július 31-nél későbbi lehet. (Hibakód=&lt;M006&gt;)</Msg>
+        </Message>
+        <Message id="34" msgLevel="fatalerror">
+            <CalcId>767</CalcId>
+            <Msg>Filmipari statiszta alkalmi munkára irányuló foglalkoztatása esetén a foglalkoztatás kezdete nem lehet korábbi, mint 2013. január 1.. (Hibakód=&lt;M016&gt;)</Msg>
+        </Message>
+        <Message id="35" msgLevel="error">
+            <CalcId>772</CalcId>
+            <Msg>Határidőn túli a bejelentés törlése/visszavonása, mivel az 5 napnál korábban bejelentett kezdetű EFO jogviszony törlésére/visszavonására irányul, így a visszavonás/törlés nem lehetséges. (Hibakód=&lt;M028&gt;)</Msg>
+        </Message>
+        <Message id="36" msgLevel="error">
+            <CalcId>801</CalcId>
+            <Msg>A foglalkoztatás kezdete nem előzheti meg a bejelentés napját. (Hibakód=&lt;M007&gt;)</Msg>
+        </Message>
+        <Message id="37" msgLevel="error">
+            <CalcId>812</CalcId>
+            <Msg>Ellenőrizze, hogy a megadott  foglalkoztatás kezdetének dátuma megfelelő-e! (Hibakód=&lt;M082&gt;)</Msg>
+        </Message>
+        <Message id="38" msgLevel="error">
+            <CalcId>815</CalcId>
+            <Msg>A foglalkoztatottat ugyanarra a napra többször is bejelentette. Kérjük, ellenőrizze a bejelentést. (Hibakód=&lt;M085&gt;)</Msg>
+        </Message>
+        <Message id="39" msgLevel="warning">
+            <CalcId>773</CalcId>
+            <Msg>Az új munkaviszonyra történő bejelentés esetén a foglalkoztatás kezdő napja kizárólag a bejelentés benyújtásának naptári napja (aznap) vagy ettől későbbi nap lehet, mert a létesítendő munkaviszonnyal kapcsolatos adatokat a munkavégzés megkezdése előtt, tehát kizárólag előremutatóan lehet bejelenteni a NAV-hoz. (Hibakód=&lt;M060&gt;)</Msg>
+        </Message>
+        <Message id="40" msgLevel="warning">
+            <CalcId>809</CalcId>
+            <Msg>Tájékoztatjuk, hogy EFO bejelentés módosítása nem lehetséges (T és U), ha a foglalkoztatás kezdete megegyezik a bejelentés napjával, mivel ebben az esetben a korábban bejelentett EFO foglalkoztatás bejelentésének módosítására csak 9 óráig, vagy a foglalkoztatás megkezdése előtt van lehetőség. (Hibakód=&lt;M022&gt;)</Msg>
+        </Message>
+        <Message id="41" msgLevel="warning">
+            <CalcId>810</CalcId>
+            <Msg>A EFO bejelentés visszavonása/törlése nem lehetséges, mivel a törlő adatlapot  határidőn túl kívánja beküldeni úgy, hogy ezzel kapcsolatban nem kapott NAV felszólítást vagy igazolási kérelmet nem csatolt. (Hibakód=&lt;1064171/M080&gt;)</Msg>
+        </Message>
+        <Message id="42" msgLevel="fatalerror">
+            <CalcId>814</CalcId>
+            <Msg>A munkavállaló egyszerűsített foglalkoztatás keretében létesített munkaviszonyainak együttes időtartama az évi 120 napot nem haladhatja meg. A kizárólag mezőgazdasági idénymunkában foglalkoztatottak esetében a 120 nap további 90 nappal meghosszabbítható. (Hibakód=&lt;M083&gt;)</Msg>
+        </Message>
+        <Message id="43" msgLevel="fatalerror">
+            <CalcId>753</CalcId>
+            <Msg>A foglalkoztató és a foglalkoztatott között alkalmi munka összesen legfeljebb öt egymást követő naptári napig létesíthető. (Hibakód=&lt;M009&gt;)</Msg>
+        </Message>
+        <Message id="44" msgLevel="fatalerror">
+            <CalcId>804</CalcId>
+            <Msg>Filmipari statiszta alkalmi munkára irányuló foglalkoztatás összesen legfeljebb öt egymást követő naptári napig jelenthető be.  (Hibakód=&lt;M017&gt;)</Msg>
+        </Message>
+        <Message id="45" msgLevel="warning">
+            <CalcId>818</CalcId>
+            <Msg>A munkavállaló egyszerűsített foglalkoztatás keretében létesített munkaviszonyainak együttes időtartama az évi 120 napot nem haladhatja meg. A kizárólag mezőgazdasági idénymunkában foglalkoztatottak esetében a 120 nap további 90 nappal meghosszabbítható. (Hibakód=&lt;M089&gt;)</Msg>
+        </Message>
+        <Message id="46" msgLevel="warning">
+            <CalcId>761</CalcId>
+            <Msg>. (Hibakód=&lt;M049&gt;)</Msg>
+        </Message>
+        <Message id="47" msgLevel="fatalerror">
+            <CalcId>365</CalcId>
+            <Msg>Amennyiben több dinamikus lapot tölt ki, mivel több foglalkoztatott személyt kíván bejelenteni, akkor a dinamikus lapokat folyamatos sorszámozással kell ellátni!  (Hibakód=&lt;M070&gt;)</Msg>
+        </Message>
+        <SearchFieldGroupId>120003</SearchFieldGroupId>
+        <SearchFieldGroupId>120014</SearchFieldGroupId>
+        <SearchWidget id="1" searchBindingType="FIELDGROUP" searchInterruptible="true" searchWidgetBinding="120014" szakrendszerType="ANYK" widgetType="BIZTOSITOTT_ADATOK">
+            <Search dojoType="Textbox" fid="0BXXXXC0002AA" label="Foglalkoztatott adóazonosító jele" name="ADOAZ" normalizedName="adoaz" required="false" type="INPUT" searcher="true" calculated="false" default="false" irids="3" mask="##########" maxLength="10" metaType="1"/>
+            <SearchResult defaultViewType="TITLE" resultCopyType="RECORDS" showResultType="NONE"/>
+            <SearchViewType>MASTERDATA</SearchViewType>
+        </SearchWidget>
+        <ValuesList id="905441427" index="1">
+            <List>U=új munkaviszony bejelentése vagy a korábbi munkaviszony módosítása (javítása)</List>
+            <List>T=munkanapok visszavonása (törlése)</List>
+            <Value>U</Value>
+            <Value>T</Value>
+        </ValuesList>
+        <ValuesList id="-959553122" index="2">
+            <List>03=Mezőgazdasági idénymunka</List>
+            <List>05=Turisztikai idénymunka</List>
+            <List>06=Alkalmi munka</List>
+            <List>07=Filmipari statiszta</List>
+            <Value>03</Value>
+            <Value>05</Value>
+            <Value>06</Value>
+            <Value>07</Value>
+        </ValuesList>
+    </Form>
+</WebUIModel>
